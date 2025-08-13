@@ -1,0 +1,382 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Panto - Modern Furniture</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Header -->
+    <header>
+        <div class="container header-container">
+            <a href="#" class="logo">Panto</a>
+            
+            <div class="nav-links">
+                <a href="#" class="active">Furniture</a>
+                <a href="#">Shop</a>
+                <a href="#">About Us</a>
+                <a href="#">Contact</a>
+            </div>
+            
+            <div class="nav-icons">
+                <div class="cart-icon">
+                    <i class="fas fa-shopping-bag"></i>
+                    <span class="cart-count">0</span>
+                </div>
+                <div class="hamburger">
+                    <i class="fas fa-bars"></i>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="hero">
+        <div class="container">
+            <div class="hero-content">
+                <h1>Make your interior more<br>minimalistic & modern</h1>
+                <p>Turn your room with panto into a lot more minimalist and modern with ease and speed</p>
+                
+                <div class="search-box">
+                    <input type="text" id="search-input" placeholder="Search furniture">
+                    <button id="search-btn">
+                        <i class="fas fa-search"></i>
+                    </button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Features Section -->
+    <section class="features">
+        <div class="container">
+            <div class="section-header">
+                <h2>Why Choosing Us</h2>
+                <p>We provide many unique work space choices so that you can choose the workspace to your liking.</p>
+            </div>
+            
+            <div class="features-grid">
+                <div class="feature-card">
+                    <h3>Many Choices</h3>
+                    <p>The advantage of hiring a workspace with us is that givees you comfortable service and all-around facilities.</p>
+                    <a href="#" class="feature-link">
+                        More Info
+                        <i class="fas fa-arrow-right"></i>
+                    </a>
+                </div>
+                
+                <div class="feature-card">
+                    <h3>Luxury facilities</h3>
+                    <p>You can get a workspace of the highst quality at an affordable price and still enjoy the facilities that are oly here.</p>
+                    <a href="#" class="feature-link">
+                        More Info
+                        <i class="fas fa-arrow-right"></i>
+                    </a>
+                </div>
+                
+                <div class="feature-card">
+                    <h3>Affordable Price</h3>
+                    <p>We provide many unique work space choices so that you can choose the workspace to your liking.</p>
+                    <a href="#" class="feature-link">
+                        More Info
+                        <i class="fas fa-arrow-right"></i>
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Products Section -->
+    <section class="products">
+        <div class="container">
+            <div class="section-header">
+                <h2>Best Selling Product</h2>
+                <p>Explore our top-rated furniture pieces loved by customers</p>
+            </div>
+            
+            <div class="section-tabs">
+                <button class="tab-btn active" data-category="all">All</button>
+                <button class="tab-btn" data-category="chair">Chair</button>
+                <button class="tab-btn" data-category="beds">Beds</button>
+                <button class="tab-btn" data-category="sofa">Sofa</button>
+                <button class="tab-btn" data-category="lamp">Lamp</button>
+            </div>
+            
+            <div class="products-grid">
+                <!-- Product 1 -->
+                <div class="product-card" data-category="chair">
+                    <div class="product-img">
+                        <img src="https://i.imgur.com/zQdQb7K.png" alt="Sakarias Armchair">
+                    </div>
+                    <div class="product-info">
+                        <div class="product-category">Chair</div>
+                        <h3 class="product-name">Sakarias Armchair</h3>
+                        <div class="product-rating">
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                        </div>
+                        <div class="product-footer">
+                            <div class="product-price">$392</div>
+                            <button class="add-to-cart" data-name="Sakarias Armchair" data-price="392">
+                                <i class="fas fa-plus"></i>
+                            </button>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Product 2 -->
+                <div class="product-card" data-category="chair">
+                    <div class="product-img">
+                        <img src="https://i.imgur.com/8uJ4n4B.png" alt="Baltsar Chair">
+                    </div>
+                    <div class="product-info">
+                        <div class="product-category">Chair</div>
+                        <h3 class="product-name">Baltsar Chair</h3>
+                        <div class="product-rating">
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star-half-alt"></i>
+                        </div>
+                        <div class="product-footer">
+                            <div class="product-price">$299</div>
+                            <button class="add-to-cart" data-name="Baltsar Chair" data-price="299">
+                                <i class="fas fa-plus"></i>
+                            </button>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Product 3 -->
+                <div class="product-card" data-category="chair">
+                    <div class="product-img">
+                        <img src="https://i.imgur.com/7k4DfXw.png" alt="Anjay Chair">
+                    </div>
+                    <div class="product-info">
+                        <div class="product-category">Chair</div>
+                        <h3 class="product-name">Anjay Chair</h3>
+                        <div class="product-rating">
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="far fa-star"></i>
+                        </div>
+                        <div class="product-footer">
+                            <div class="product-price">$519</div>
+                            <button class="add-to-cart" data-name="Anjay Chair" data-price="519">
+                                <i class="fas fa-plus"></i>
+                            </button>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Product 4 -->
+                <div class="product-card" data-category="chair">
+                    <div class="product-img">
+                        <img src="https://i.imgur.com/6CgEK2d.png" alt="Nyantuy Chair">
+                    </div>
+                    <div class="product-info">
+                        <div class="product-category">Chair</div>
+                        <h3 class="product-name">Nyantuy Chair</h3>
+                        <div class="product-rating">
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                        </div>
+                        <div class="product-footer">
+                            <div class="product-price">$921</div>
+                            <button class="add-to-cart" data-name="Nyantuy Chair" data-price="921">
+                                <i class="fas fa-plus"></i>
+                            </button>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Product 5 -->
+                <div class="product-card" data-category="sofa">
+                    <div class="product-img">
+                        <img src="https://i.imgur.com/9bOa2Uz.png" alt="Modern Sofa">
+                    </div>
+                    <div class="product-info">
+                        <div class="product-category">Sofa</div>
+                        <h3 class="product-name">Modern Sofa</h3>
+                        <div class="product-rating">
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star-half-alt"></i>
+                        </div>
+                        <div class="product-footer">
+                            <div class="product-price">$799</div>
+                            <button class="add-to-cart" data-name="Modern Sofa" data-price="799">
+                                <i class="fas fa-plus"></i>
+                            </button>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Product 6 -->
+                <div class="product-card" data-category="beds">
+                    <div class="product-img">
+                        <img src="https://i.imgur.com/4F6KzX7.png" alt="Luxury Bed">
+                    </div>
+                    <div class="product-info">
+                        <div class="product-category">Beds</div>
+                        <h3 class="product-name">Luxury Bed</h3>
+                        <div class="product-rating">
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="far fa-star"></i>
+                        </div>
+                        <div class="product-footer">
+                            <div class="product-price">$1,299</div>
+                            <button class="add-to-cart" data-name="Luxury Bed" data-price="1299">
+                                <i class="fas fa-plus"></i>
+                            </button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            
+            <a href="#" class="view-all-btn">
+                View All
+                <i class="fas fa-arrow-right"></i>
+            </a>
+        </div>
+    </section>
+
+    <!-- Testimonials Section -->
+    <section class="testimonials">
+        <div class="container">
+            <div class="testimonials-header">
+                <div class="subtitle">Testimonials</div>
+                <h2>Our Client Reviews</h2>
+            </div>
+            
+            <div class="testimonials-grid">
+                <!-- Testimonial 1 -->
+                <div class="testimonial-card">
+                    <p class="testimonial-text">"Makasih Panto, aku sekarang berasa tinggal di apartment karena barang-barang yang terlihat mewah"</p>
+                    <div class="testimonial-author">
+                        <div class="author-img"></div>
+                        <div class="author-info">
+                            <h4>Ibuk Sukijan</h4>
+                            <p>Ibu Rumah Tangga</p>
+                            <div class="testimonial-rating">
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Testimonial 2 -->
+                <div class="testimonial-card">
+                    <p class="testimonial-text">"Sangat terjangkau untuk kantong saya yang tidak terlalu banyak"</p>
+                    <div class="testimonial-author">
+                        <div class="author-img"></div>
+                        <div class="author-info">
+                            <h4>Mpok Ina</h4>
+                            <p>Karyawan Swasta</p>
+                            <div class="testimonial-rating">
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star-half-alt"></i>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Testimonial 3 -->
+                <div class="testimonial-card">
+                    <p class="testimonial-text">"Terimakasih banyak, kini ruanganku menjadi lebih mewah dan terlihat mahal"</p>
+                    <div class="testimonial-author">
+                        <div class="author-img"></div>
+                        <div class="author-info">
+                            <h4>Bang Upin</h4>
+                            <p>Pedagang Asongan</p>
+                            <div class="testimonial-rating">
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="far fa-star"></i>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-col">
+                    <h3>Panto</h3>
+                    <p>The advantage of hiring a workspace with us is that givees you comfortable service and all-around facilities.</p>
+                </div>
+                
+                <div class="footer-col">
+                    <h3>Services</h3>
+                    <ul class="footer-links">
+                        <li><a href="#">Email Marketing</a></li>
+                        <li><a href="#">Campaigns</a></li>
+                        <li><a href="#">Branding</a></li>
+                        <li><a href="#">Offline</a></li>
+                    </ul>
+                </div>
+                
+                <div class="footer-col">
+                    <h3>Furniture</h3>
+                    <ul class="footer-links">
+                        <li><a href="#">Beds</a></li>
+                        <li><a href="#">Chair</a></li>
+                        <li><a href="#">All</a></li>
+                    </ul>
+                </div>
+                
+                <div class="footer-col">
+                    <h3>Follow Us</h3>
+                    <div class="social-links">
+                        <a href="#"><i class="fab fa-facebook-f"></i></a>
+                        <a href="#"><i class="fab fa-twitter"></i></a>
+                        <a href="#"><i class="fab fa-instagram"></i></a>
+                        <a href="#"><i class="fab fa-linkedin-in"></i></a>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="footer-bottom">
+                <p>Copyright © 2021 Panto Furniture</p>
+                <div class="footer-bottom-links">
+                    <a href="#">Terms & Conditions</a>
+                    <a href="#">Privacy Policy</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <script src="./script.js">
+        
+    </script>
+</body>
+</html>
